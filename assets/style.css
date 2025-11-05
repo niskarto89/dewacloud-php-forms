@@ -1,0 +1,22 @@
+/* assets/style.css */
+:root{ --ink:#1f2937; --muted:#6b7280; --bg:#f9fafb; --accent:#2563eb; }
+*{ box-sizing:border-box }
+body{ font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial; color:var(--ink); background:var(--bg); margin:0 }
+.container{ max-width: 980px; margin: 24px auto; padding: 0 16px }
+.card{ background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding:18px; box-shadow: 0 1px 2px rgba(0,0,0,.04) }
+h1,h2{ margin:6px 0 12px }
+label{ display:block; margin:12px 0 6px; font-weight:600 }
+input[type=text],input[type=email],input[type=number],input[type=date],textarea,select{
+  width:100%; padding:10px 12px; border:1px solid #d1d5db; border-radius:8px; outline:none;
+}
+input:focus, textarea:focus, select:focus{ border-color:var(--accent) }
+.btn{ background:var(--accent); color:#fff; padding:10px 14px; border:none; border-radius:10px; cursor:pointer }
+.btn.secondary{ background:#1118270D; color:#111827; border:1px solid #e5e7eb }
+.table{ width:100%; border-collapse: collapse; margin-top:12px }
+.table th,.table td{ border:1px solid #e5e7eb; padding:8px; text-align:left }
+.badge{ padding:4px 8px; border-radius:999px; font-size:12px; background:#EEF2FF; color:#3730A3 }
+.field-row{ display:flex; gap:12px; align-items:flex-start; margin-bottom:12px }
+.field-row > div{ flex:1 }
+.field-controls{ display:flex; gap:8px; align-items:center }
+.small{ color:var(--muted); font-size:12px }
+hr.sep{ border:none; border-top:1px dashed #e5e7eb; margin:16px 0 }
